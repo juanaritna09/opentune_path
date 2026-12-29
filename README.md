@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/icon/ikon.png" width="160" alt="Logo OpenTune Path">
+</p>
+
+<p align="center">
+  <a href="https://github.com/juanaritna09/opentune_path/releases/latest/download/OpenTunePath.apk"><b>⬇️ Unduh APK (Android arm64)</b></a>
+</p>
+
 ### OpenTune Path
 
 An open-source guitar tuner with free alternate tunings, no ads, and no account required. Built with Flutter, with pitch detection written in Rust.
